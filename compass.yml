@@ -1,0 +1,16 @@
+name: Norma
+id: ari:cloud:compass:a2e680e8-84b4-492b-b81a-63ccf54df4ee:component/08293dd5-9ad1-4ed5-b339-095a7626ef2b/0ebace2a-d128-497a-b2c7-f12cab6f2230
+description: null
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/LacunaSoftware/Norma
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
