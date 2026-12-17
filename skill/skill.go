@@ -13,9 +13,9 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/permission"
-	"github.com/Autumn-27/norma/tool"
+	"github.com/LacunaSoftware/Norma/llm"
+	"github.com/LacunaSoftware/Norma/permission"
+	"github.com/LacunaSoftware/Norma/tool"
 	"gopkg.in/yaml.v3"
 )
 

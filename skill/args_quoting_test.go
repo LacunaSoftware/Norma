@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/norma/tool"
+	"github.com/LacunaSoftware/Norma/tool"
 )
 
 func invokeBody(t *testing.T, args string) string {
